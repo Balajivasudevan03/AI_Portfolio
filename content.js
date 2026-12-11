@@ -33,7 +33,7 @@ const PROFILE = {
   linkedin: "https://www.linkedin.com/in/your-username",
 
   // Button that downloads your resume (put the PDF in the folder). Leave "" to hide.
-  resume: "images/resume_6.pdf.pdf"                                         // e.g. "resume.pdf"
+  resume: "resume/Resume_6.pdf"                                        // e.g. "resume.pdf"
 };
 
 /* ---------- 2. SKILLS ---------- */
