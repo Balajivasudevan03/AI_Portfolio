@@ -6,13 +6,13 @@
 
 /* ---------- 1. ABOUT ME / PERSONAL DETAILS ---------- */
 const PROFILE = {
-  name: "Balaji",                                   // your name
+  name: "Balaji Vasudevan",                                   // your name
   tagline: "AI Builder | Machine Learning | Robotics", // line under your name
   intro: "I build practical AI projects, from idea to working demo.", // hero sentence
 
   // Your photo. Put the image in the "images" folder and write its name here.
   // Leave "" (empty) to show your initial instead.
-  photo: "",                                         // e.g. "images/me.jpg"
+  photo: "images/me.jpg",                                         // e.g. "images/me.jpg"
 
   // About Me paragraphs. Add or remove lines as you like.
   about: [
@@ -33,7 +33,7 @@ const PROFILE = {
   linkedin: "https://www.linkedin.com/in/your-username",
 
   // Button that downloads your resume (put the PDF in the folder). Leave "" to hide.
-  resume: ""                                         // e.g. "resume.pdf"
+  resume: "images/resume_6.pdf"                                         // e.g. "resume.pdf"
 };
 
 /* ---------- 2. SKILLS ---------- */
