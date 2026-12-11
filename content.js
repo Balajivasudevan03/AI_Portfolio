@@ -16,7 +16,7 @@ const PROFILE = {
 
   // About Me paragraphs. Add or remove lines as you like.
   about: [
-    "Hi, I'm Balaji. I enjoy building AI-powered tools and exploring how machines learn and move.",
+    "Hi, I'm Balaji Vasudevan. I enjoy building AI-powered tools and exploring how machines learn and move.",
     "Write 2 or 3 more lines about yourself here: what you study or do, what you love building, and what you want to learn next."
   ],
 
